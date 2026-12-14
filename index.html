@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade do CartShare</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main>
+<header><div class="logo" aria-hidden="true">C</div><strong>CartShare</strong></header>
+<h1>Política de Privacidade</h1>
+<p class="muted">Última atualização: 14 de dezembro de 2026</p>
+
+<p>O CartShare é um app de lista de compras para dividir as compras entre duas
+ou mais pessoas. Ele é desenvolvido por Aislan Gabriel. Esta política explica
+quais dados o app usa, para quê e como você pode apagá-los.</p>
+
+<div class="card">
+<strong>Em resumo:</strong> suas listas ficam no seu celular. Quando você
+compartilha uma lista pela internet, ela vai criptografada: nem nós nem o
+Google conseguimos ler o conteúdo. A conta é opcional. Não há anúncios, não
+rastreamos o uso do app e não vendemos nem repassamos seus dados.
+</div>
+
+<h2>1. Dados que ficam só no seu celular</h2>
+<p>Listas, itens, quantidades, preços, observações, categorias, histórico de
+compras, histórico de preços, estatísticas, orçamento, divisão de gastos e o
+seu apelido ficam guardados no próprio aparelho. Eles não são enviados para
+nós. Ao desinstalar o app, esses dados são apagados do celular.</p>
+
+<h2>2. Listas compartilhadas</h2>
+<p>Você escolhe com quem compartilhar cada lista. Há três jeitos:</p>
+<ul>
+<li><strong>Por proximidade:</strong> os celulares conversam direto entre si,
+por Bluetooth e Wi-Fi, usando o Nearby Connections do Google Play Services.
+Para isso o Android pede as permissões de dispositivos próximos (e, no Android
+12 ou mais antigo, de localização). O app não lê, não guarda e não envia a sua
+localização.</li>
+<li><strong>Por arquivo:</strong> o app gera um arquivo que você envia pelo
+aplicativo que escolher (por exemplo, Quick Share ou WhatsApp).</li>
+<li><strong>Pela internet:</strong> o estado da lista é guardado no Google
+Firebase (Cloud Firestore). Antes de sair do celular, o conteúdo é
+criptografado (AES-256-GCM) com uma chave que só os aparelhos que têm a lista
+conhecem. Junto ficam identificadores técnicos que não mostram o conteúdo: um
+código aleatório do aparelho, o identificador do usuário no Firebase e a data
+do envio.</li>
+</ul>
+<p>Na lista compartilhada, a outra pessoa vê o seu apelido e o que você faz na
+lista (por exemplo, "Ana pegou Leite").</p>
+
+<h2>3. Conta (opcional)</h2>
+<p>O app funciona sem conta. Sem conta, para sincronizar pela internet, ele usa
+uma conta anônima do Firebase Authentication (só um identificador aleatório).
+Se você criar uma conta, o Firebase Authentication guarda:</p>
+<ul>
+<li>com e-mail e senha: seu nome, seu e-mail e a senha (guardada pelo Firebase
+de forma protegida; nós não temos acesso a ela);</li>
+<li>com o Google: seu nome, seu e-mail, sua foto de perfil e o identificador da
+sua conta Google.</li>
+</ul>
+<p>Usamos esses dados só para você entrar no app e para mostrar seu nome para
+quem divide a lista com você.</p>
+
+<h2>4. Câmera e notificações</h2>
+<p>A câmera é usada só quando você pede para ler o preço de uma etiqueta. A foto
+é analisada no próprio celular (ML Kit, do Google) e não é guardada nem
+enviada. As notificações (por exemplo, "Ana pegou Leite") são geradas no seu
+celular a partir das listas que você compartilha.</p>
+
+<h2>5. Com quem os dados são compartilhados</h2>
+<p>Não vendemos nem repassamos dados a terceiros. O app usa serviços do Google
+para funcionar (Firebase Authentication, Cloud Firestore, Nearby Connections e
+ML Kit), que tratam os dados em nosso nome. Veja a
+<a href="https://firebase.google.com/support/privacy">privacidade do Firebase</a>
+e a <a href="https://policies.google.com/privacy">Política de Privacidade do
+Google</a>. Toda comunicação com a internet é feita com conexão segura
+(HTTPS).</p>
+
+<h2>6. Por quanto tempo e como apagar</h2>
+<ul>
+<li>Dados do celular: até você apagar no app ou desinstalar o app.</li>
+<li>Conta e cópias criptografadas das listas: até você excluir a conta. No app,
+em <strong>Minha conta &gt; Excluir conta</strong>, a conta é apagada junto
+com as cópias das listas que este aparelho enviou para a internet. Também dá
+para pedir a exclusão sem o app: veja
+<a href="excluir-conta.html">Excluir a conta do CartShare</a>.</li>
+</ul>
+
+<h2>7. Crianças</h2>
+<p>O CartShare é destinado a maiores de 18 anos e não coleta dados de crianças
+de propósito.</p>
+
+<h2>8. Mudanças nesta política</h2>
+<p>Se esta política mudar, a data no topo da página é atualizada.</p>
+
+<h2>9. Contato</h2>
+<p>Dúvidas ou pedidos sobre seus dados: <a href="mailto:EMAIL_DE_CONTATO">EMAIL_DE_CONTATO</a>.</p>
+
+<nav><a href="excluir-conta.html">Excluir a conta do CartShare</a></nav>
+</main>
+</body>
+</html>
